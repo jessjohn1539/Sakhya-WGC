@@ -1,0 +1,125 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import Section from "../components/Section.astro";
+import PageTitle from "../components/PageTitle.astro";
+
+import Award2024 from "../assets/images/Recognitions/punjab-women-director-award_march 2024.jpg";
+import Award2025 from "../assets/images/Recognitions/state-level-award-march-2025.jpg";
+import Award2026 from "../assets/images/Recognitions/dimension-global-march-2026.jpg";
+
+const recognitions = [
+    {
+        title: "Awarded as Women Director by Punjab",
+        date: "March 2024",
+        image: Award2024,
+    },
+    {
+        title: "State Level Award",
+        date: "March 2025",
+        image: Award2025,
+    },
+    {
+        title: "Dimension Global Christian Chamber of Commerce",
+        date: "March 2026",
+        image: Award2026,
+    },
+];
+---
+
+<PageLayout title="Sakhya Work Recognized">
+
+    <div class="pt-[130px]"></div>
+
+    <Section>
+
+        <PageTitle
+            primaryText="Sakhya Work"
+            secondaryText="Recognized"
+        />
+
+        <div class="recognition-grid">
+            {
+                recognitions.map((recognition) => (
+                    <div class="recognition-card">
+
+                        <a href={recognition.image.src} target="_blank" rel="noopener noreferrer">
+                            <img
+                                src={recognition.image.src}
+                                alt={recognition.title}
+                                class="recognition-image"
+                            />
+                        </a>
+
+                        <div class="recognition-content">
+                            <h2>{recognition.title}</h2>
+                            <p>{recognition.date}</p>
+                        </div>
+
+                    </div>
+                ))
+            }
+        </div>
+
+    </Section>
+
+</PageLayout>
+
+<style>
+    .recognition-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+        margin-bottom: 50px;
+    }
+
+    .recognition-card {
+        background-color: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+        transition: transform 0.3s ease;
+    }
+
+    .recognition-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .recognition-image {
+        width: 100%;
+        height: 320px;
+        object-fit: contain;
+        background-color: #f5f5f5;
+        padding: 10px;
+    }
+
+    .recognition-content {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .recognition-content h2 {
+        font-size: 20px;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 10px;
+    }
+
+    .recognition-content p {
+        font-size: 16px;
+        color: #666;
+        font-weight: 500;
+    }
+
+    @media (max-width: 1024px) {
+        .recognition-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: 640px) {
+        .recognition-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
