@@ -1,17 +1,20 @@
 ---
 // Layout
 import PageLayout from "../layouts/PageLayout.astro";
+
 // Components
 import TeamCard from "../components/TeamCard.astro";
 import Section from "../components/Section.astro";
+
 // Assets
 import HeroImage from "../assets/images/Team/Team_hero.webp";
 import JohnisaImage from "../assets/images/Team/johnisa-almeida.jpg";
+import RajniImage from "../assets/images/Team/rajni-faroz.jpg";
+
 import {
   TeamMember1,
   TeamMember3,
   TeamMember4,
-  TeamMember5,
   TeamMember6,
   TeamMember7,
   TeamMember8,
@@ -19,7 +22,6 @@ import {
   TeamMember10,
   TeamMember11,
   TeamMember12,
-  TeamMember13,
   TeamMember14,
   TeamMember15,
 } from "../assets/images/Team";
@@ -30,7 +32,7 @@ const team_members = [
     name: "Dr. Natty Lopes",
     post: "Director",
     txt: `Dr. Natty Lopes has been awarded PhD degree from University of Mumbai. She had received fellowship from  Rise up and had done her presentation at California State University, Okhland for Rise up team on behalf of her organisation Nirmal Institute -Sakhya women's guidence cell.
-Being woman director of Sakhya women's organisations she received an award on international women's day 8th March,2024. She has worked in the social work sector for the past 30 years. Her main areas of interest are community organization, disaster management, training in youth-related issues, gender justice, health, and involvement in environmental movements.
+Being woman director of Sakhya women's organisations she received an award on international women's day 8th March,2024. She has worked in the social work sector for the past 30 years. Her main areas of interest are community organization, disaster management, training in youth-related issues, gender justice, health, and involvement in environmental movements.
 She has cooperated with numerous national and international organizations while working with individuals, including Oxfam, CASA, and the Swiss Agency for Development and Corporation (SDC). Along with other SDC partners, she also contributed to the training handbook released by SDC.
 From 2013 to 2018, Ms. Natty served as Joint Treasurer and Executive Member of the Council of International Fellowship (CIF) and the Bombay Association of Trained Social Workers (BATSW). She was chosen for an International Social Work Exchange Program and had the opportunity to visit Greece in 2009, Ohio in the United States in 2012, and CIF Austria in 2015.
 The manual “Nirogi Jivan, Anandi Jivan,” written by Dr. Natty, contains information covered in the “Preventative Health Care” training workshops offered by Health Promotions Trust. She was instrumental in translating the handbook on “Creating Hope and Health for the Girl Child,” into Marathi, now known as “Mulich Arogya ek Navi Pahat”.
@@ -44,8 +46,7 @@ She has been on POSH committee of Reserve Bank of India, Fort ,Reserve Bank of I
     txt: `Johnisa Almeida is a Bachelor of Social Work graduate from Nirmala Niketan and is currently pursuing a Master of Arts in Social Innovation & Entrepreneurship (MASIE). She is currently working with Sakhya Women’s Guidance Cell, where she contributes to initiatives focused on supporting and empowering women.
 During her BSW, she gained practical experience through community fieldwork, casework, awareness programmes, and working with children, women, and vulnerable communities. These experiences developed her interest in women’s empowerment, counselling, mental health, and community development.
 As an emerging social work professional, she is passionate about understanding social issues, working closely with communities, and creating meaningful and sustainable social change. Through her work at Sakhya and her ongoing studies in social innovation and entrepreneurship, she aims to continuously learn, develop her professional skills, and contribute to creating safe, supportive, and empowering spaces for women and communities.`,
-},
-  
+  },
   {
     img: TeamMember4,
     name: "Adv. Vidya Suresh Patil",
@@ -57,10 +58,16 @@ Her key area of expertise is networking and advocacy, and she has made a signifi
 On the occasion of International Women’s Day, MahilaDakshata Samiti (Vinoba Bhave Nagar Police Station) presented her with an award and recognised her for her outstanding contribution in the field of social work.`,
   },
   {
-    img: TeamMember5,
-    name: "Adv. Rushila Rebello",
+    img: RajniImage,
+    name: "Adv. Rajni Sunil Faroz",
     post: "Lawyer",
-    txt: `Advocate Rushila Rebello is a human rights lawyer, activist and a national level trainer. She worked at the Supreme Court, Delhi High Court, National Consumer Redressal Commission, District Consumer Redressal Forum and the lower courts in Delhi as an advocate. Currently she is working with the Family Court, Mumbai and is a member of internal complaints committee of several corporates and establishments. She has published a number of scientific papers on gender issues. She has imparted numerous training programmes and workshops on gender issues and soft skills at national and state level.`,
+    txt: `B.Com., LL.M. | Advocate | Women's Rights Advocate
+
+Adv. Rajni Sunil Faroz is a qualified legal professional holding a Bachelor of Commerce (B.Com.) degree and a Master of Laws (LL.M.). She is committed to promoting women's rights, empowerment, dignity and social justice.
+
+Through her association with Sakhya, she works towards supporting women, creating awareness about their legal rights, and helping women access justice, equality and opportunities. She believes that every woman deserves to live with dignity, confidence and independence.
+
+With her legal knowledge and commitment to social welfare, she strives to make a meaningful difference in the lives of women and contribute towards building a more just and gender-equal society.`,
   },
   {
     img: TeamMember6,
@@ -82,13 +89,13 @@ While pursuing her master’s in Counselling, Mrs. Cheryl has been volunteering 
     post: "Community Organizer / Trainer",
     txt: `Shalini Jadhav has 18 years of combined professional experience. She has a degree in the arts and 13 years of experience working with nonprofit organisations to her credit. She excels at both dealing with the systems and with people at the grassroots level. She has been associated with Sakhya for the past 12 years, and she is a capable administrator.
   She made a valuable input to the training module. She has been responsible for publishing the annual calendar and quarterly magazine “Hunkar” for Sakhya during the past two years.
-  She enjoys reading books, novels, and poems to broaden her knowledge. She also enjoys watching television. She is able to readily interact with the women in the neighbourhood and has good PR skills.`,
+  She enjoys reading books, novels, and poems to broaden her knowledge. She also enjoys watching television. She is able to readily interact with the women in the neighbourhood and has good PR skills.`,
   },
   {
     img: TeamMember3,
     name: "Adv.Shradha S. Patil",
     post: "Lawyer / Professor",
-    txt: `Adv.Shradha S.Patil is a lawyer and a professor. She has work experience as lawyer from last 6years with specialization in Civil and matrimonial cases. She has experience in conducting POSH trainings and handling cases. She represents Sakhya's at various institutions as external member of Internal committee.`,
+    txt: `Adv.Shradha S.Patil is a lawyer and a professor. She has work experience as lawyer from last 6years with specialization in Civil and matrimonial cases. She has experience in conducting POSH trainings and handling cases. She represents Sakhya's at various institutions as external member of Internal committee.`,
   },
   {
     img: TeamMember9,
@@ -118,12 +125,6 @@ She enjoys maintaining relationships with people and working alongside them to f
 She is willing to labour around the clock for the sake of women’s rights and says that she finds happiness in her work.`,
   },
   {
-    img: TeamMember13,
-    name: "Ms. Asha Tupe",
-    post: "Community Animator",
-    txt: `Asha Tupe has been in contact with SAKHYA for the past two years. But even before she started working for SAKHYA, she was constantly supporting the organization by providing community service and taking part in our sessions and events. She is ever eager to work and assist others. She continues to plan activities with the staff and encourages them to takeactive part, especially with students. She has received recognition as a Community Leader in Nehru Nagar.`,
-  },
-  {
     img: TeamMember14,
     name: "Ms. Pushpa Pawar",
     post: "Community Animator",
@@ -135,19 +136,18 @@ She is willing to labour around the clock for the sake of women’s rights and s
     post: "Support Staff",
     txt: `Since the past eight years, Parvati has been working with Sakhya. She belongs to one of our support groups made up of local Nala Sopara mahila mandal / SHG residents. She is devoted to her work and committed to it.`,
   },
-
-   
 ];
 ---
 
 <PageLayout title="About">
   <!-- <Hero
-		bgImg={HeroBg}
-		title="About Us"
-		subText=""
-		overlay={true}
-		overlayOpacity={0.7}
-	/> -->
+    bgImg={HeroBg}
+    title="About Us"
+    subText=""
+    overlay={true}
+    overlayOpacity={0.7}
+  /> -->
+
   <img
     src={HeroImage.src}
     alt=""
@@ -159,6 +159,7 @@ She is willing to labour around the clock for the sake of women’s rights and s
       <span class="text-txt">Our <span class="text-col-3">Team</span></span>
     </div>
   </div>
+
   <Section>
     <div class="mx-auto w-fit max-w-screen-xl px-4 py-4 sm:px-6 lg:px-8">
       {
