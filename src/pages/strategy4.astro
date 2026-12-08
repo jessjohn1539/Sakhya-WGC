@@ -1,11 +1,13 @@
 ---
 // Layout
 import PageLayout from "../layouts/PageLayout.astro";
+
 // Components
 import Section from "../components/Section.astro";
-// Assets
 
+// Assets
 import HeroImage from "../assets/images/Strategy4/strategy4_hero.webp";
+
 import {
   Police1,
   Police2,
@@ -14,239 +16,295 @@ import {
   EMP1,
   EMP2,
 } from "../assets/images/Strategy4";
-import Kalamb from "../assets/images/Strategy4/Kalamb/Kalamb.jpeg";
-import MahilaArogya from "../assets/images/Strategy4/MahilaArogya/MahilaArogya.jpeg"
-import survey from "../assets/images/Strategy4/Survey/survey.jpeg"
-import cannosa1 from "../assets/images/Strategy4/Cannosa/cannosa2.jpg"
-import cannosa2 from "../assets/images/Strategy4/Cannosa/cannosa2.jpg"
 
+import Kalamb from "../assets/images/Strategy4/Kalamb/Kalamb.jpeg";
+import MahilaArogya from "../assets/images/Strategy4/MahilaArogya/MahilaArogya.jpeg";
+import survey from "../assets/images/Strategy4/Survey/survey.jpeg";
+import cannosa1 from "../assets/images/Strategy4/Cannosa/cannosa2.jpg";
+import cannosa2 from "../assets/images/Strategy4/Cannosa/cannosa2.jpg";
+
+// Networking with Government photographs
+import Government1 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-1.jpeg";
+import Government2 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-2.jpeg";
+import Government3 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-3.jpeg";
+import Government4 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-4.jpeg";
+import Government5 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-5.jpeg";
+import Government6 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-6.jpeg";
+
+const governmentImages = [
+  Government1,
+  Government2,
+  Government3,
+  Government4,
+  Government5,
+  Government6,
+];
 ---
 
 <PageLayout title="Research and Advocacy">
-    <img
-      src={HeroImage.src}
-      alt=""
-      class="w-full h-[350px] md:h-[500px] xl:h-[600px] pt-[110px] opacity-[0.95] object-cover"
-    />
+  <img
+    src={HeroImage.src}
+    alt=""
+    class="w-full h-[350px] md:h-[500px] xl:h-[600px] pt-[110px] opacity-[0.95] object-cover"
+  />
 
-    <Section>
-      <div class="flex items-center justify-center pt-10 text-3xl font-bold">
-        <span class="text-txt text-center"
-          >Research and <span class="text-col-3">Advocacy</span></span
-        >
-      </div>
-    </Section>
-    <Section>
-      <div
-        class="flex flex-col items-center justify-center"
-      >
-        <div class="flex flex-col items-center">
+  <Section>
+    <div class="flex items-center justify-center pt-10 text-3xl font-bold">
+      <span class="text-txt text-center">
+        Research and <span class="text-col-3">Advocacy</span>
+      </span>
+    </div>
+  </Section>
+
+  <Section>
+    <div class="flex flex-col items-center justify-center">
+
+      <!-- Collective Impact -->
+
+      <div class="flex flex-col items-center">
         <div
-          class="text-center relative pt-24 text-2xl font-bold pb-1 w-fit border-b-4 box-border border-col-4 
+          class="text-center relative pt-24 text-2xl font-bold pb-1 w-fit border-b-4 box-border border-col-4
           after:absolute after:-bottom-1 after:right-0 after:w-[1ch] after:h-1.5 after:bg-col-1-light
           before:absolute before:-bottom-1 before:left-0 before:w-[1ch] before:h-1.5 before:bg-col-1-light"
         >
-          <span 
-          class="text-txt flex flex-wrap gap-2 justify-center whitespace-nowrap"
-              >Collective <span class="text-col-3">Impact</span></span
+          <span
+            class="text-txt flex flex-wrap gap-2 justify-center whitespace-nowrap"
           >
-        </div>
-          <p
-            class="text-sm text-txt md:text-base w-[300px] sm:w-[500px] md:w-[600px] lg:w-[900px] xl:w-[1100px] text-justify pt-6 leading-7 xl:leading-8"
-          >
-            Networking and Advocacy forms an integral part of Sakhya’s
-            activities. We believe that change and transformation is achieved by
-            working in solidarity. Hence we network with partners at the
-            district level, state level and the national level. This gives
-            Sakhya a platform to work together to effect changes at the policy
-            level.
-          </p>
+            Collective <span class="text-col-3">Impact</span>
+          </span>
         </div>
 
-        <!-- img carousal 1 heading -->
-          <div
-          class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1 text-center"
+        <p
+          class="text-sm text-txt md:text-base w-[300px] sm:w-[500px] md:w-[600px] lg:w-[900px] xl:w-[1100px] text-justify pt-6 leading-7 xl:leading-8"
         >
-          <span class="text-txt text-center"
-            >Assement Survey, <span class="text-col-3">Katkari Pada </span>
-      </span>
-          
-          <div class="w-full h-[4px] bg-col-4"></div>
-        </div>
-
-        <div
-          class="grid grid-cols-1 justify-center gap-10 items-center pt-[40px] shrink-0"
-        >
-          <img
-            src={survey.src}
-            class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-        </div>
-
-         <!-- img carousal 6 heading -->
-
-        <div
-          class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1"
-        >
-          <span class="text-txt flex flex-wrap gap-2 justify-center w-max whitespace-nowrap"
-            >Networking with <span class="text-col-3">Cannosa</span></span
-          >
-          <div class="w-full h-[4px] bg-col-4"></div>
-        </div>
-
-        <!-- img carousal 6 -->
-        <div
-          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 justify-center gap-10 items-center pt-[40px] shrink-0"
-        >
-          <img
-            src={cannosa1.src}
-            class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-          <img
-            src={cannosa2.src}
-            class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-        </div>
-
-        <!-- img carousal 1 heading -->
-          <div
-          class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1 text-center"
-        >
-          <span class="text-txt text-center"
-            >Maharashtra Mahila <span class="text-col-3">Arogya Parishad</span
-            >
-          <div class="w-full h-[4px] bg-col-4"></div>
-        </div>
-
-        <div
-          class="grid grid-cols-1 justify-center gap-10 items-center pt-[40px] shrink-0"
-        >
-          <img
-            src={MahilaArogya.src}
-            class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-        </div>
-          <!-- img carousal 1 heading -->
-          <div
-          class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1 text-center"
-        >
-          <span class="text-txt text-center"
-            >Sakhya's Efforts Honored by <span class="text-col-3">Kalamb Grampanchayat</span
-            ><br /><span class="text-txt"
-              >(Sarpanch, Gramsevak, Members, and Agriculture Department Representative)</span
-            ></span
-          >
-          <div class="w-full h-[4px] bg-col-4"></div>
-        </div>
-
-        <div
-          class="grid grid-cols-1 justify-center gap-10 items-center pt-[40px] shrink-0"
-        >
-          <img
-            src={Kalamb.src}
-            class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-        </div>
-
-        <!-- img carousal 2 heading -->
-        <div
-          class="flex flex-col items-center justify-center pt-32 text-2xl font-bold pb-1"
-        >
-          <span class="text-txt text-center"
-            >Networking & Collaboration <span class="text-col-3"
-              >with Police</span
-            ></span
-          >
-          <div class="w-full h-[4px] bg-col-4"></div>
-        </div>
-        <!-- <div
-        class="flex flex-col items-center justify-center pt-10 text-xl font-bold pb-1"
-      >
-        <span class="text-txt"
-          >Leaflet distribution in the <span class="text-col-3">Community</span
-          ></span
-        >
-      </div> -->
-        <!-- img carousal 2 -->
-        <!-- If images are less than 3, then use the below code -->
-        <div
-          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center gap-10 items-center pt-[40px] shrink-0"
-        >
-          <img
-            src={Police1.src}
-            class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-          <img
-            src={Police2.src}
-            class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-          <img
-            src={Police3.src}
-            class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-        </div>
-
-        <!-- img carousal 3 heading -->
-        <div
-          class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1"
-        >
-          <span class="text-txt text-center"
-            >Economic Empowerment <span class="text-col-3"
-              >with CA Rachana Ranade</span
-            ></span
-          >
-          <div class="w-full h-[4px] bg-col-4"></div>
-        </div>
-
-        <!-- img carousal 4 -->
-        <!-- If images are less than 3, then use the below code -->
-        <div
-          class="grid grid-cols-1 md:grid-cols-2 justify-center gap-10 items-center pt-[40px] shrink-0"
-        >
-          <img
-            src={EMP1.src}
-            class="h-[250px] w-full overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-          <img
-            src={EMP2.src}
-            class="h-[250px] w-full overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-        </div>
-
-        <!-- img carousal 4 heading -->
-        <div
-          class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1 text-center"
-        >
-          <span class="text-txt text-center"
-            >Network with We Action Group & <span class="text-col-3">CHARI</span
-            ><br /><span class="text-txt"
-              >(Commonwealth and Human Rights Initiatives)</span
-            ></span
-          >
-          <div class="w-full h-[4px] bg-col-4"></div>
-        </div>
-
-        <!-- img carousal 3 -->
-        <div
-          class="grid grid-cols-1 justify-center gap-10 items-center pt-[40px] shrink-0"
-        >
-          <img
-            src={CHARI1.src}
-            class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
-            alt=""
-          />
-        </div>
-
+          Networking and Advocacy forms an integral part of Sakhya’s
+          activities. We believe that change and transformation is achieved by
+          working in solidarity. Hence we network with partners at the
+          district level, state level and the national level. This gives
+          Sakhya a platform to work together to effect changes at the policy
+          level.
+        </p>
       </div>
-    </Section>
+
+      <!-- Assessment Survey, Katkari Pada -->
+
+      <div
+        class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1 text-center"
+      >
+        <span class="text-txt text-center">
+          Assement Survey, <span class="text-col-3">Katkari Pada </span>
+        </span>
+
+        <div class="w-full h-[4px] bg-col-4"></div>
+      </div>
+
+      <div
+        class="grid grid-cols-1 justify-center gap-10 items-center pt-[40px] shrink-0"
+      >
+        <img
+          src={survey.src}
+          class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+      </div>
+
+      <!-- Networking with Cannosa -->
+
+      <div
+        class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1"
+      >
+        <span
+          class="text-txt flex flex-wrap gap-2 justify-center w-max whitespace-nowrap"
+        >
+          Networking with <span class="text-col-3">Cannosa</span>
+        </span>
+
+        <div class="w-full h-[4px] bg-col-4"></div>
+      </div>
+
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 justify-center gap-10 items-center pt-[40px] shrink-0"
+      >
+        <img
+          src={cannosa1.src}
+          class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+
+        <img
+          src={cannosa2.src}
+          class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+      </div>
+
+      <!-- NEW SECTION: Networking with Government -->
+
+      <div
+        class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1 text-center"
+      >
+        <span class="text-txt text-center">
+          Networking with <span class="text-col-3">Government</span>
+        </span>
+
+        <div class="w-full h-[4px] bg-col-4"></div>
+      </div>
+
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center gap-10 items-center pt-[40px] w-full max-w-[1100px]"
+      >
+        {
+          governmentImages.map((photo, index) => (
+            <img
+              src={photo.src}
+              class="h-[250px] w-full overflow-hidden rounded-xl object-cover"
+              alt={`Networking with Government - Photo ${index + 1}`}
+              loading="lazy"
+            />
+          ))
+        }
+      </div>
+
+      <!-- Maharashtra Mahila Arogya Parishad -->
+
+      <div
+        class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1 text-center"
+      >
+        <span class="text-txt text-center">
+          Maharashtra Mahila <span class="text-col-3">Arogya Parishad</span>
+        </span>
+
+        <div class="w-full h-[4px] bg-col-4"></div>
+      </div>
+
+      <div
+        class="grid grid-cols-1 justify-center gap-10 items-center pt-[40px] shrink-0"
+      >
+        <img
+          src={MahilaArogya.src}
+          class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+      </div>
+
+      <!-- Kalamb Grampanchayat -->
+
+      <div
+        class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1 text-center"
+      >
+        <span class="text-txt text-center">
+          Sakhya's Efforts Honored by
+          <span class="text-col-3">Kalamb Grampanchayat</span>
+          <br />
+          <span class="text-txt">
+            (Sarpanch, Gramsevak, Members, and Agriculture Department Representative)
+          </span>
+        </span>
+
+        <div class="w-full h-[4px] bg-col-4"></div>
+      </div>
+
+      <div
+        class="grid grid-cols-1 justify-center gap-10 items-center pt-[40px] shrink-0"
+      >
+        <img
+          src={Kalamb.src}
+          class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+      </div>
+
+      <!-- Networking & Collaboration with Police -->
+
+      <div
+        class="flex flex-col items-center justify-center pt-32 text-2xl font-bold pb-1"
+      >
+        <span class="text-txt text-center">
+          Networking & Collaboration
+          <span class="text-col-3">with Police</span>
+        </span>
+
+        <div class="w-full h-[4px] bg-col-4"></div>
+      </div>
+
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center gap-10 items-center pt-[40px] shrink-0"
+      >
+        <img
+          src={Police1.src}
+          class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+
+        <img
+          src={Police2.src}
+          class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+
+        <img
+          src={Police3.src}
+          class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+      </div>
+
+      <!-- Economic Empowerment -->
+
+      <div
+        class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1"
+      >
+        <span class="text-txt text-center">
+          Economic Empowerment
+          <span class="text-col-3">with CA Rachana Ranade</span>
+        </span>
+
+        <div class="w-full h-[4px] bg-col-4"></div>
+      </div>
+
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 justify-center gap-10 items-center pt-[40px] shrink-0"
+      >
+        <img
+          src={EMP1.src}
+          class="h-[250px] w-full overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+
+        <img
+          src={EMP2.src}
+          class="h-[250px] w-full overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+      </div>
+
+      <!-- Network with We Action Group & CHARI -->
+
+      <div
+        class="flex flex-col items-center justify-center pt-20 text-2xl font-bold pb-1 text-center"
+      >
+        <span class="text-txt text-center">
+          Network with We Action Group &
+          <span class="text-col-3">CHARI</span>
+          <br />
+          <span class="text-txt">
+            (Commonwealth and Human Rights Initiatives)
+          </span>
+        </span>
+
+        <div class="w-full h-[4px] bg-col-4"></div>
+      </div>
+
+      <div
+        class="grid grid-cols-1 justify-center gap-10 items-center pt-[40px] shrink-0"
+      >
+        <img
+          src={CHARI1.src}
+          class="h-[250px] w-auto overflow-hidden rounded-xl object-cover"
+          alt=""
+        />
+      </div>
+
+    </div>
+  </Section>
 </PageLayout>
