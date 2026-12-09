@@ -6,7 +6,7 @@ import PageLayout from "../layouts/PageLayout.astro";
 import Section from "../components/Section.astro";
 
 // Assets
-import HeroImage from "../assets/images/Strategy4/strategy4_hero.webp";
+import HeroImage from "../assets/images/Strategy4/strategy4_hero_new.jpg";
 
 import {
   Police1,
@@ -29,7 +29,6 @@ import Government2 from "../assets/images/Strategy4/NetworkingGovernment/network
 import Government3 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-3.jpeg";
 import Government4 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-4.jpeg";
 import Government5 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-5.jpeg";
-import Government6 from "../assets/images/Strategy4/NetworkingGovernment/networking-government-6.jpeg";
 
 const governmentImages = [
   Government1,
@@ -37,16 +36,17 @@ const governmentImages = [
   Government3,
   Government4,
   Government5,
-  Government6,
 ];
 ---
 
 <PageLayout title="Research and Advocacy">
+  <div class="w-full pt-[110px] flex justify-center">
   <img
     src={HeroImage.src}
-    alt=""
-    class="w-full h-[350px] md:h-[500px] xl:h-[600px] pt-[110px] opacity-[0.95] object-cover"
+    alt="Research and Advocacy"
+    class="w-full h-auto max-h-[600px] object-contain"
   />
+</div>
 
   <Section>
     <div class="flex items-center justify-center pt-10 text-3xl font-bold">
