@@ -3,15 +3,57 @@ import PageLayout from "../layouts/PageLayout.astro";
 ---
 
 <PageLayout title="Featured Video">
-  <section class="flex justify-center py-8">
-    <iframe
-      width="800"
-      height="450"
-      src="https://www.youtube.com/embed/Z9hVhERJ7S4"
-      title="YouTube video player"
-      frameborder="0"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-      allowfullscreen
-    ></iframe>
+
+  <section class="max-w-5xl mx-auto px-6 pt-[140px] pb-16">
+
+    <h1 class="text-4xl font-bold text-center mb-12 text-col-4">
+      Video <span class="text-col-3">Gallery</span>
+    </h1>
+
+    <!-- Existing YouTube Video -->
+    <div class="mb-16">
+
+      <h2 class="text-2xl font-semibold text-center mb-6 text-col-4">
+        Featured Video
+      </h2>
+
+      <div class="max-w-[800px] mx-auto">
+        <iframe
+          class="w-full aspect-video rounded-xl shadow-lg"
+          src="https://www.youtube.com/embed/Z9hVhERJ7S4"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+    </div>
+
+    <!-- New Village Level Sustainable Efforts Video -->
+    <div>
+
+      <h2 class="text-2xl font-semibold text-center mb-6 text-col-4">
+        Village Level Sustainable Efforts
+      </h2>
+
+      <div class="max-w-[800px] mx-auto">
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          class="w-full rounded-xl shadow-lg bg-black"
+        >
+          <source
+            src="/videos/village-level-sustainable-efforts.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support video playback.
+        </video>
+      </div>
+
+    </div>
+
   </section>
+
 </PageLayout>
